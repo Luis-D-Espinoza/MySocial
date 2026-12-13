@@ -48,7 +48,8 @@ body {
     z-index: 1;
 }
  .hero-container {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
     width: 1280px;
     max-width: 1920px;
     height:700px;
@@ -110,7 +111,7 @@ body {
    height: 410px;
    margin: 0.5rem;
    background-color: #EFF0F3;
-   gap: 0.2rem;
+   gap: 1rem;
  }
 
  .fieldset{
@@ -127,6 +128,7 @@ body {
    width: 320px;
    height: 288px;
    margin-top: 1.4rem;
+   padding-right: 50px;
 }
 
 .list {
@@ -155,3 +157,33 @@ body {
    font-family: 'katagami-sans';
    font-weight: 800;
 }
+
+/* Blog Posts Section*/
+
+.blog-posts {
+   display: flex;
+   border: 1px solid #ddd;
+   border-radius: 4px;
+   grid-column: span 2;
+   height: 240px;
+   width: 760px;
+   margin: 1rem;
+
+}
+
+.posts-list h2 {
+   border-bottom: 1px solid black;
+}
+.post-wrapper {
+   display: flex;
+   border-bottom: 1px solid black;
+   list-style-type: none;
+   width: 758px;
+   padding: 10px;
+   justify-content: space-between;
+}
+
+.post-wrapper a {
+   text-decoration: none;
+   color: inherit;
+} 
