@@ -1,3 +1,7 @@
+@font-face {
+   font-family: 'katagami-sans';
+   src: url(katagami-sans-full-wght-normal.woff2);
+}
 * {
     margin: 0;
     padding: 0;
@@ -50,12 +54,13 @@ body {
     height:700px;
     
     margin: 0 auto;
-    padding: 0 20px;
-    gap: 1rem;
-    background-color: #eff0f3;
     /*
-    border: 1px solid #d1d1d1
+    padding: 0 4px;
+    gap: 1rem;
     */
+    background-color: #eff0f3;
+    font-family: 'katagami-sans';
+    border: 1px solid #d1d1d1;
  }
 /* make profile image border radius 12p */
  .profile-box{
@@ -67,24 +72,30 @@ body {
     padding: 1rem;
     margin: 1rem;
     background-color: #eff0f3;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
 
  }
 
+.profile-image {
+      width: 120px;
+      height: 120px;
+      border-radius: 12px;
+      margin-right: 1rem;
+}
  .social-link-icons {
-    display: block
+    display: block;
     justify-content: center;
     align-items:center;
     gap: 1rem;
-    margin-top: 1rem;
+    margin-top: 0.2rem;
     list-style-type: none;
     
  }
 
- .profile-excerpt {
+ .profile-header {
     display: flex;
     width: 300px;
     height: 150px;
-    margin: 1rem;
  }
 
  .social-icon {
@@ -93,29 +104,29 @@ body {
  }
 
  .backlogs {
-    display: flex;
-    flex-direction: column;
-    width: 400px;
-    height: 400px;
-    padding: 0;
-    margin: 0.5rem;
-    background-color: #eff0f3;
+   display: flex;
+   flex-direction: column;
+   width: 334px;
+   height: 410px;
+   margin: 0.5rem;
+   background-color: #EFF0F3;
+   gap: 0.2rem;
  }
 
  .fieldset{
     border: 1px solid #ddd;
     padding: 0.5rem;
-    margin: 0;
     border-radius: 4px;
     width: 100px;
     height:204px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
  }
 
 .Game {
    display: flex;
-   width: 302px;
+   width: 320px;
    height: 288px;
-   border: 1px solid red;
+   margin-top: 1.4rem;
 }
 
 .list {
@@ -124,18 +135,23 @@ body {
    gap: 1rem;
    width: 300px;
    height: 150px;
-   padding: 0.5rem;
+   padding: 0.1rem;
    margin: 0.5rem;
    list-style-type: none;
    text-wrap: balance;
-   justify-content: space-between;
+
 
    
 }
 
 .list li {
-    line-height: 1.4rem;;
+    line-height: 1.2rem;
     min-height: 2rem;
-    padding: 0.4rem;
-    border-radius: 4px;
+    border-bottom: 1px solid black;
    }
+
+
+.profile-name {
+   font-family: 'katagami-sans';
+   font-weight: 800;
+}
