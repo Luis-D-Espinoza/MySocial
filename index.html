@@ -96,6 +96,29 @@
 
                 </ul>
             </div>
+            <div class="NewBacklogsContainer">
+                <fieldset>
+                    <legend>Backlogs</legend>
+                    <div class="tab-bar">
+                        <button class="tab-button" onclick="openBackLog('Books')">Books</button>
+                        <button class="tab-button" onclick="openBackLog('Games')">Games</button>
+                    </div>
+                    <div id="Books" class="Books Tab">
+                        <ul class="reading-list">
+                            <li><i>The Great Gatsby</i><br>F. Scott Fitzgerald (1925)</br></li>
+                            <li><i>Hirohito and the Making of Modern Japan</i> Herbert P. Bix(2000)</li>
+                            <li><s><i>Waiting Years</i> Fumiko Enchi (1971)</s></li>
+                        </ul>
+                    </div>
+                    <div id="Games" class="Games Tab" style="display:none">
+                        <ul class="list">
+                            <li>Celeste</li>
+                            <li>Twilight Princess</li>
+                            <li><s>Ocarina of Time Remake 100%</s></li>
+                        </ul>
+                    </div>
+                </fieldset>
+            </div>
         </div>
     </section>
     <section id ="Pictures" class = "Modal-Pictures">
@@ -121,5 +144,7 @@
             </button>
         </div>
     </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
