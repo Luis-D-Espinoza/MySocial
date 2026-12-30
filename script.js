@@ -1,14 +1,19 @@
 
-console.log('JS connected');
+console.log('hi');
 
 
 
-function openBackLog(backLog) {
+function openbackLog(backLog,clickedButton) {
     const list = document.querySelectorAll(".Tab");
+    const buttons = document.querySelectorAll(".tab-button");
 
     list.forEach(Tab => {
         Tab.style.display = "none";
     });
-
-    document.getElementById(backLog).style.display = "block";
+    
+    buttons.forEach(button => {
+        button.classList.remove("active");
+    });
+    document.getElementById(backLog).style.display = "flex";
+    clickedButton.classList.add("active")
 }

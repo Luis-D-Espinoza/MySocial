@@ -307,25 +307,47 @@ body {
 
 .tab-bar {
    display: flex;
-   justify-content: center;
+   gap:1px;
+
 }
 
 .tab-button {
    border: 1px solid black;
-   font-size: 24px;
-   width: 200px;
-   cursor: pointer;
+   font-size: 16px;
+   width: 174px;
+   cursor: pointer;  
+   border-radius: 6px 30px 0 0;
+   border-bottom: none;
+   background-color: #5b5b5e;
+   &.active {
+      background-color: #f2efe9;
+   }
+
 }
 .tab-button :hover {
    cursor: pointer;
+   color: red;
 }
 
 .NewBacklogsContainer {
-   background-color: #EFF0F3;
-   height: 240px;
-   width: 406px;
+   background-color: #f4ecdf;
+   height: 228px;
+   width: 352px;
+   border-radius: 4px;
+
+
+   .new-fieldset {
+   }
 
    legend {
       color: #888;
+      font-size: 14px;
+      padding-bottom: 5px;
    }
+}
+
+
+
+.Games {
+   display: none;
 }

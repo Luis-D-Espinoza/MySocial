@@ -97,11 +97,11 @@
                 </ul>
             </div>
             <div class="NewBacklogsContainer">
-                <fieldset>
+                <fieldset class="">
                     <legend>Backlogs</legend>
                     <div class="tab-bar">
-                        <button class="tab-button" onclick="openBackLog('Books')">Books</button>
-                        <button class="tab-button" onclick="openBackLog('Games')">Games</button>
+                        <button class="tab-button" onclick="openbackLog('Books', this)">Books</button>
+                        <button class="tab-button" onclick="openbackLog('Games', this)">Games</button>
                     </div>
                     <div id="Books" class="Books Tab">
                         <ul class="reading-list">
@@ -110,7 +110,7 @@
                             <li><s><i>Waiting Years</i> Fumiko Enchi (1971)</s></li>
                         </ul>
                     </div>
-                    <div id="Games" class="Games Tab" style="display:none">
+                    <div id="Games" class="Games Tab">
                         <ul class="list">
                             <li>Celeste</li>
                             <li>Twilight Princess</li>
