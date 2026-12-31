@@ -331,18 +331,22 @@ body {
 
 .NewBacklogsContainer {
    background-color: #f4ecdf;
-   height: 228px;
-   width: 352px;
-   border-radius: 4px;
+   height: 238px;
+   width: 368px;
+   border-radius: 6px;
 
 
    .new-fieldset {
+      border: 1px solid black;
+      height: 230px;
+      margin: 0 8px;
    }
 
    legend {
       color: #888;
       font-size: 14px;
       padding-bottom: 5px;
+      margin: 0 20px;
    }
 }
 
