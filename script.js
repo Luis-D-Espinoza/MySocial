@@ -17,3 +17,6 @@ function openbackLog(backLog,clickedButton) {
     document.getElementById(backLog).style.display = "flex";
     clickedButton.classList.add("active")
 }
+
+// clicks tab_button at load.
+document.querySelector(".tab-button").click()

@@ -318,15 +318,14 @@ body {
    cursor: pointer;  
    border-radius: 6px 30px 0 0;
    border-bottom: none;
-   background-color: #5b5b5e;
+   background-color: #808080;
    &.active {
-      background-color: #f2efe9;
+      background-color: #c0c0c0;
    }
 
 }
 .tab-button :hover {
-   cursor: pointer;
-   color: red;
+   cursor: pointer;  
 }
 
 .NewBacklogsContainer {
